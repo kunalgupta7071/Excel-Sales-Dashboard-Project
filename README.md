@@ -55,7 +55,7 @@ This dashboard helps identify:
 
 ## 📷 Dashboard Preview
 
-![ABC Executive Summary and Profitability Dashboard](dashboard.png)
+![ABC Executive Summary and Profitability Dashboard](Dashboard.png)
 
 ## 🚀 Project Outcome
 Developed an interactive business dashboard to transform sales data into meaningful visual insights and support better business decision-making.
