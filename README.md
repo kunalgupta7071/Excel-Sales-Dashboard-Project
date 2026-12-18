@@ -61,6 +61,6 @@ This dashboard helps identify:
 Developed an interactive business dashboard to transform sales data into meaningful visual insights and support better business decision-making.
 
 ## 👨‍💻 Author
-Kunal Gupta
+Kunal Modanwal
 
-**Domain:** Data Analytics | Microsoft Excel
+| Microsoft Excel
